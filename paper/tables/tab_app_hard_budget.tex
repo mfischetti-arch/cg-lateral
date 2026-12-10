@@ -1,0 +1,43 @@
+\begin{table}[htbp]
+\centering
+\caption{Matched equal-token hard-budget comparison (\texttt{Qwen3.5-9B}, 160k and 320k hard caps across MathArena80 and LiveCodeBench60, $1{,}960$ total evaluations; 320k \texttt{CG-Direct} and \texttt{CG-Lateral} reuse the Early-ON outcomes from Table~\ref{tab:app_trial1_earlystop}). Decomposed solver wall-clock time excludes post-hoc grading ($0.0$\,s on math; $5.8$--$14.2$\,s on 160k coding and $10.4$--$19.3$\,s on 320k coding). Pooled ($N=140$) exact McNemar contrasts for \texttt{CG-Direct} under matched caps show no statistically significant accuracy separation from \texttt{Maj@8} (160k: $+2.1$\,pp, 95\% CI $[-4.3, +8.6]$, $p=0.6636$; 320k: $+0.7$\,pp, CI $[-5.0, +7.1]$, $p=1.0000$) or from \texttt{Wave44-Simple} (160k: $+4.3$\,pp, $p=0.2632$, $p_{\mathrm{Holm}}=1.0000$; 320k: $+2.9$\,pp, $p=0.5235$, $p_{\mathrm{Holm}}=1.0000$). Across all $1{,}960$ runs, only one micro-overshoot occurred (\texttt{Wave44-Simple} on \texttt{apex\_18} at 160k: $160{,}525$ tokens, $+0.33\%$).}
+\label{tab:app_hard_budget}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Cap / Suite & Method & Solved (Acc.) & Tot.\ Tok. & Out.\ Tok. & Solver Wall & LLM API & Py/Pub \\
+\midrule
+160k / Math80 (80) & \texttt{CG-Direct} & 21/80 (26.2\%) & 149.1k & 108.2k & 548\,s & 1527\,s & 8.9/0.0\,s \\
+ & \texttt{CG-Lateral} & 22/80 (27.5\%) & 149.4k & 109.5k & 554\,s & 1601\,s & 5.9/0.0\,s \\
+ & \texttt{Maj@8} & 18/80 (22.5\%) & 155.8k & 127.8k & 489\,s & 1824\,s & 0.5/0.0\,s \\
+ & \texttt{Adaptive-Cons.} & 22/80 (27.5\%) & 152.6k & 115.8k & 1143\,s & 1660\,s & 1.7/0.0\,s \\
+ & \texttt{Wave44-Simple} & 17/80 (21.2\%) & 149.5k & 121.3k & 497\,s & 1778\,s & 1.3/0.0\,s \\
+ & \texttt{AMS-Hard} & 19/80 (23.8\%) & 122.5k & 80.8k & 891\,s & 1126\,s & 7.5/0.0\,s \\
+ & \texttt{AMS-Wide} & 18/80 (22.5\%) & 143.3k & 106.7k & 794\,s & 1509\,s & 5.6/0.0\,s \\
+\midrule
+320k / Math80 (80) & \texttt{CG-Direct} & 27/80 (33.8\%) & 234.8k & 149.3k & 808\,s & 2149\,s & 15.3/0.0\,s \\
+ & \texttt{CG-Lateral} & 25/80 (31.2\%) & 241.2k & 153.4k & 870\,s & 2234\,s & 14.6/0.0\,s \\
+ & \texttt{Maj@8} & 25/80 (31.2\%) & 199.6k & 148.0k & 560\,s & 2109\,s & 1.6/0.0\,s \\
+ & \texttt{Adaptive-Cons.} & 22/80 (27.5\%) & 187.0k & 138.4k & 1459\,s & 1973\,s & 2.2/0.0\,s \\
+ & \texttt{Wave44-Simple} & 25/80 (31.2\%) & 182.7k & 135.7k & 518\,s & 1973\,s & 0.4/0.0\,s \\
+ & \texttt{AMS-Hard} & 21/80 (26.2\%) & 137.2k & 87.2k & 976\,s & 1212\,s & 6.7/0.0\,s \\
+ & \texttt{AMS-Wide} & 24/80 (30.0\%) & 201.6k & 132.8k & 1117\,s & 1888\,s & 9.4/0.0\,s \\
+\midrule
+160k / LCB60 (60) & \texttt{CG-Direct} & 22/60 (36.7\%) & 142.5k & 79.0k & 474\,s & 1106\,s & 6.0/0.3\,s \\
+ & \texttt{CG-Lateral} & 21/60 (35.0\%) & 142.6k & 82.5k & 504\,s & 1172\,s & 4.3/0.1\,s \\
+ & \texttt{Maj@8} & 22/60 (36.7\%) & 148.5k & 90.8k & 376\,s & 1258\,s & 5.0/0.2\,s \\
+ & \texttt{Adaptive-Cons.} & 20/60 (33.3\%) & 140.4k & 82.2k & 770\,s & 1141\,s & 5.5/0.4\,s \\
+ & \texttt{Wave44-Simple} & 20/60 (33.3\%) & 130.3k & 80.0k & 422\,s & 1132\,s & 5.9/0.2\,s \\
+ & \texttt{AMS-Hard} & 25/60 (41.7\%) & 137.6k & 70.5k & 803\,s & 961\,s & 8.2/0.1\,s \\
+ & \texttt{AMS-Wide} & 25/60 (41.7\%) & 150.2k & 81.8k & 644\,s & 1134\,s & 11.6/0.2\,s \\
+\midrule
+320k / LCB60 (60) & \texttt{CG-Direct} & 26/60 (43.3\%) & 225.5k & 120.3k & 737\,s & 1694\,s & 9.4/0.2\,s \\
+ & \texttt{CG-Lateral} & 25/60 (41.7\%) & 231.7k & 125.2k & 781\,s & 1771\,s & 11.0/0.2\,s \\
+ & \texttt{Maj@8} & 27/60 (45.0\%) & 217.3k & 124.6k & 532\,s & 1729\,s & 6.0/0.6\,s \\
+ & \texttt{Adaptive-Cons.} & 26/60 (43.3\%) & 196.9k & 117.6k & 1275\,s & 1629\,s & 4.7/0.6\,s \\
+ & \texttt{Wave44-Simple} & 24/60 (40.0\%) & 173.8k & 105.2k & 518\,s & 1495\,s & 5.5/0.3\,s \\
+ & \texttt{AMS-Hard} & 25/60 (41.7\%) & 183.7k & 87.0k & 1030\,s & 1187\,s & 12.3/0.2\,s \\
+ & \texttt{AMS-Wide} & 24/60 (40.0\%) & 238.2k & 117.4k & 1072\,s & 1619\,s & 16.3/0.4\,s \\
+\bottomrule
+\end{tabular}}
+\end{table}

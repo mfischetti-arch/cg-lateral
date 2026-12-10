@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\caption{Paired $2\times 2$ architectural factorial (\texttt{Qwen3.5-9B}, $N=140$: MathArena $N=80$ + LiveCodeBench $N=60$) and sub-benchmark/outcome stratifications across all suites. Note that Confirm60 AIME comprises 30 \texttt{aime\_2026} plus 2 near-duplicate \texttt{aime\_2026\_I} items (deduplicated Confirm58 yields 49/58 for \texttt{CG-Lateral} vs.\ 40/58 for \texttt{AMS-Adapter}).}
+\label{tab:app_factorial_splits}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Slice ($N$) & \texttt{Pass@1} & \texttt{Maj@8} & \texttt{AMS} & \texttt{Ung-Dir} & \texttt{Ung-Lat} & \texttt{CG-Dir} & \texttt{CG-Lat} \\
+\midrule
+Factorial Pooled (140) & 30/140 (21.4\%) & 45/140 (32.1\%) & 49/140 (35.0\%) & 45/140 (32.1\%) & 50/140 (35.7\%) & 58/140 (41.4\%) & 56/140 (40.0\%) \\
+\midrule
+9B Math: APEX Shortlist (47) & 0/47 (0\%) & 4/47 (9\%) & 4/47 (9\%) & 4/47 (9\%) & 7/47 (15\%) & 8/47 (17\%) & 9/47 (19\%) \\
+9B Math: HMMT Feb 2026 (33) & 13/33 (39\%) & 18/33 (55\%) & 16/33 (48\%) & 19/33 (58\%) & 16/33 (48\%) & 20/33 (61\%) & 21/33 (64\%) \\
+9B Math: Pass@1 correct (13) & 13/13 (100\%) & 11/13 (85\%) & 10/13 (77\%) & 13/13 (100\%) & 11/13 (85\%) & 12/13 (92\%) & 13/13 (100\%) \\
+9B Math: Pass@1 incorrect (67) & 0/67 (0\%) & 11/67 (16\%) & 10/67 (15\%) & 10/67 (15\%) & 12/67 (18\%) & 16/67 (24\%) & 17/67 (25\%) \\
+\midrule
+9B Code: LCB Medium (20) & 13/20 (65\%) & 12/20 (60\%) & 17/20 (85\%) & 15/20 (75\%) & 17/20 (85\%) & 16/20 (80\%) & 15/20 (75\%) \\
+9B Code: LCB Hard (40) & 4/40 (10\%) & 11/40 (28\%) & 12/40 (30\%) & 7/40 (18\%) & 10/40 (25\%) & 14/40 (35\%) & 11/40 (28\%) \\
+\midrule
+9B Confirm: AIME 2026 (30+2) (32) & 20/32 (62\%) & 25/32 (78\%) & 24/32 (75\%) & -- & -- & 27/32 (84\%) & 26/32 (81\%) \\
+9B Confirm: CMIMC 2025 (28) & 13/28 (46\%) & 18/28 (64\%) & 17/28 (61\%) & -- & -- & 21/28 (75\%) & 24/28 (86\%) \\
+\midrule
+32B Math: APEX Shortlist (47) & 3/47 (6\%) & 6/47 (13\%) & 7/47 (15\%) & -- & -- & 8/47 (17\%) & 6/47 (13\%) \\
+32B Math: HMMT Feb 2026 (33) & 15/33 (45\%) & 12/33 (36\%) & 14/33 (42\%) & -- & -- & 17/33 (52\%) & 15/33 (45\%) \\
+\bottomrule
+\end{tabular}}
+\end{table}

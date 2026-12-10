@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Bounded diagnostic experiments on the 23 \texttt{ArXivMath} research problems from \cite{lattimer2026ams} alongside the published higher-budget AMS cost curve on \texttt{gpt-6.1-sol} (where ``Solved'' denotes a correct final answer together with a proof accepted by an LLM judge). Local \texttt{claude-haiku-5-5} and \texttt{claude-sonnet-5-5} runs use the verbatim AMS LLM-judge protocol and the local \texttt{ams\_prover} arm (distinct from vLLM \texttt{AMS-Adapter}); the early-stopped 8-problem \texttt{gpt-6.1-sol} slice is graded deterministically against locked gold and paired against published AMS on the exact same 8 problems.}
+\label{tab:app_frontier_arxiv}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model / Regime & Method & $N$ & Right Ans. & Solved & Mean Cost \\
+\midrule
+\texttt{gpt-6.1-sol} (AMS published) & Lone Run 1 & 23 & 5/23 (21.7\%) & 4/23 (17.4\%) & \$0.70 \\
+\texttt{gpt-6.1-sol} (AMS published) & Lone Best-of-$k$ & 23 & 9/23 (39.1\%) & 8/23 (34.8\%) & \$3.87 \\
+\texttt{gpt-6.1-sol} (AMS published) & One Team of 4 & 23 & 14/23 (60.9\%) & 13/23 (56.5\%) & \$12.07 \\
+\texttt{gpt-6.1-sol} (AMS published) & Full AMS Prover (1,879 turns) & 23 & 18/23 (78.3\%) & 18/23 (78.3\%) & \$33.78 \\
+\midrule
+\texttt{claude-haiku-5-5} ($\le 10$ calls) & \texttt{Naive} / \texttt{ams\_prover} / \texttt{Ungated-Lat} & 23 & 2 / 2 / 1 & 0 / 0 / 0 & \$0.67--\$1.84 \\
+\texttt{claude-sonnet-5-5} ($\le 10$ calls) & \texttt{Naive} ($k=4$) & 23 & 3/23 (13.0\%) & 0/23 (0.0\%) & \$1.48 \\
+\texttt{claude-sonnet-5-5} ($\le 10$ calls) & Local \texttt{ams\_prover} & 23 & 6/23 (26.1\%) & 2/23 (8.7\%) & \$2.46 \\
+\texttt{claude-sonnet-5-5} ($\le 10$ calls) & \texttt{Ungated-Lateral} & 23 & 2/23 (8.7\%) & 2/23 (8.7\%) & \$1.31 \\
+\midrule
+\texttt{gpt-6.1-sol} (AMS, same 8-prob.\ slice) & Full AMS Prover (1,613.4 API resp.) & 8 & 7/8 (87.5\%) & 7/8 (87.5\%) & \$24.61 \\
+\texttt{gpt-6.1-sol} ($\le 11$ calls, 8-prob.\ slice) & \texttt{CG-Lateral} (2 strong + 1 mod.\ early stops) & 8 & 0/8 (0.0\%) & -- (proof not graded) & \$0.90 \\
+\bottomrule
+\end{tabular}}
+\end{table}

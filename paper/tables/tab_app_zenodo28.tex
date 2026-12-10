@@ -1,0 +1,41 @@
+\begin{table}[htbp]
+\centering
+\caption{Per-instance telemetry for all 28 curated public Zenodo preprints, ordered with fully closed instances first (all DOIs carry the prefix \texttt{10.5281/zenodo.}; v2 revisions appear on Records~12, 15, 17, 27, and~28; ``0-split'' on Records~7--9 denotes zero interval-subdivision splits needed). \emph{Status} distinguishes fully closed open instances (\emph{Closed}: 13, Records~1--13) from complete proofs of challenging open subcases, auxiliary bounds, or sharpened constants on broader conjectures (\emph{Subcase}: 15, Records~14--28). \emph{Active Wall} sums consecutive artifact-timestamp intervals $\le 1.5$\,h per instance, excluding unattended idle gaps $> 1.5$\,h. \emph{Audits (Models)} reports cross-family referee/audit rounds and all frontier model families participating across generation and auditing (G = Google Gemini, A = Anthropic Claude, O = OpenAI GPT; e.g., on Record~3, G led generation while A and O executed the 4 audit rounds). \emph{\texttt{PO}} marks author-logged observational attribution of whether a fresh or directly carried-over agent-generated provocation preceded the key reformulation (\texttt{Yes*}: 10/28, including direct carry-over of the $n=8$ corner-reach pivot on Record~2) or no new provocation was used (\texttt{No}: 18/28, including Record~3). \emph{Scope} states what Lean~4 checks: \emph{Full} = complete discrete/combinatorial statement (7 Pure Lean~4.36.0 records plus Record~15, which imports Mathlib and uses \texttt{native\_decide}), \emph{Core} = finite/algebraic certificate core in Pure Lean~4 without Mathlib $\mathbb{R}$ (18 records; continuous bridge proved in the accompanying manuscript), \emph{Axiom} = axiomatic 3-sphere interface linked to SAT unsatisfiability (2 records). \emph{Thms} reports public compiled Lean~4 theorems matching the Zenodo archives (all 27 records other than Record~15 use zero-dependency Pure Lean~4.36.0, \texttt{0 sorry}, \texttt{leanchecker}-verified; *Record~15 imports Mathlib across 14 modules, 108 theorems, 279 lemmas, 8{,}974 lines, using \texttt{native\_decide} in \texttt{Case2Certificate.lean}; $^{\dagger}$Records~14 and~24 pair Pure Lean~4.36.0 with a standalone Python RUP checker for binary DRAT proofs).}
+\label{tab:app_zenodo28}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}rlllrrcllrr@{}}
+\toprule
+\# & Domain & Problem Instance & Library & Status & Active Wall & Audits (Models) & \texttt{PO} & Scope & Thms & Zenodo ID \\
+\midrule
+1 & Covering \& Hadwiger Geom. & Optimal covering of the unit square by $8$ equal disks & Covering lit. & Closed & 3.8\,h & 4 (G,A,O) & Yes* & Core & 94 & \texttt{24991409} \\
+2 & Covering \& Hadwiger Geom. & Optimal covering of the unit square by $9$ equal disks & Covering lit. & Closed & 3.0\,h & 4 (G,A,O) & Yes* & Core & 100 & \texttt{24992239} \\
+3 & Covering \& Hadwiger Geom. & Optimal covering of the unit square by $10$ disks (30+ yr open) & Covering lit. & Closed & 3.9\,h & 4 (G,A,O) & No & Core & 134 & \texttt{24997291} \\
+4 & Covering \& Hadwiger Geom. & Optimal covering of equilateral triangle by $7$ equal disks & Covering lit. & Closed & 5.3\,h & 5 (G,A,O) & Yes* & Core & 172 & \texttt{24992131} \\
+5 & Covering \& Hadwiger Geom. & Optimal covering of equilateral triangle by $8$ equal disks & Covering lit. & Closed & 3.9\,h & 4 (G,A,O) & Yes* & Core & 118 & \texttt{24991495} \\
+6 & Covering \& Hadwiger Geom. & Optimal covering of regular pentagon by $6$ equal disks & Covering lit. & Closed & 2.4\,h & 5 (G,A,O) & No & Core & 113 & \texttt{24995645} \\
+7 & Covering \& Hadwiger Geom. & Optimal covering of regular pentagon by $7$ equal disks (0-split) & Covering lit. & Closed & 2.6\,h & 4 (G,A,O) & No & Core & 95 & \texttt{24997967} \\
+8 & Covering \& Hadwiger Geom. & Optimal covering of regular hexagon by $8$ equal disks (0-split) & Covering lit. & Closed & 2.6\,h & 5 (G,A,O) & No & Core & 91 & \texttt{24996322} \\
+9 & Covering \& Hadwiger Geom. & Optimal covering of regular hexagon by $9$ equal disks (0-split) & Covering lit. & Closed & 2.3\,h & 4 (G,A,O) & No & Core & 92 & \texttt{24997086} \\
+10 & Covering \& Hadwiger Geom. & Hadwiger simplices $\Gamma_{n+3}(S^n)$ ($n\ge 3$) \& $\Gamma_7(S^3)=7/11$ & Covering lit. & Closed & 2.3\,h & 3 (G,A,O) & No & Core & 216 & \texttt{25008484} \\
+11 & Discrete \& Convex Geometry & Packing $n=6$ unit regular hexagons (\#6.35) & AlphaEvolve & Closed & 1.7\,h & 2 (G,A,O) & Yes* & Core & 75 & \texttt{24987716} \\
+12 & Discrete \& Convex Geometry & Packing $n=7$ unit regular hexagons (\#6.35, v2) & AlphaEvolve & Closed & 3.7\,h & 5 (G,A,O) & Yes* & Core & 76 & \texttt{24986200} \\
+13 & Analysis \& Poly.\ Ineq. & Primal Smale mean value conjecture at $d=6$ ($\mathbb{Q}$-SOS) & AlphaEvolve & Closed & 1.6\,h & 2 (G,A,O) & Yes* & Core & 253 & \texttt{24988335} \\
+\midrule
+14 & Polyhedral \& Comb.\ Opt. & Hirsch bound $\Delta(4,13)\le 9$ (4-polytopes \& 3-spheres) & Classical & Subcase & 4.4\,h & 10 (A,O) & No & Axiom & 110$^{\dagger}$ & \texttt{24917813} \\
+15 & Extremal Combinatorics & Frankl union-closed conjecture at height 5 (v2) & Classical & Subcase & 15.7\,h & 3 (A,O) & Yes* & Full & 108* & \texttt{24956450} \\
+16 & Math.\ Physics \& Biology & Static vacuum Einstein $\Lambda > 0$ (cubic horizon-flux bound) & Classical & Subcase & 6.7\,h & 9 (A,O) & No & Core & 40 & \texttt{24922006} \\
+17 & Extremal Combinatorics & Tuza's conjecture ($\Delta(T(G))\le 5$, link-block $\le 13$ / cycles, v2) & Classical & Subcase & 10.6\,h & 10 (G,A,O) & No & Full & 64 & \texttt{24974344} \\
+18 & Extremal Combinatorics & Tutte's 3-flow conjecture (5-edge-cut shores $\le 11$) & Classical & Subcase & 6.3\,h & 9 (A,O) & No & Full & 95 & \texttt{24928913} \\
+19 & Polyhedral \& Comb.\ Opt. & Seymour's dyadic conjecture ($|S\cap B|\le 5$) & Classical & Subcase & 3.7\,h & 7 (A,O) & No & Full & 50 & \texttt{24932330} \\
+20 & Math.\ Physics \& Biology & Conformally hyperbolic AdS Penrose ($C^1$ trace threshold) & Classical & Subcase & 4.4\,h & 10 (A,O) & No & Core & 39 & \texttt{24945423} \\
+21 & Polyhedral \& Comb.\ Opt. & Seymour's dyadic conjecture ($|S\cap B|\le 7$, rank $\le 7$) & Classical & Subcase & 2.1\,h & 5 (A,O) & No & Full & 85 & \texttt{24956990} \\
+22 & Extremal Combinatorics & Frankl conjecture (3-set $T$ with $h(D_T)\le 3$, unbounded $h^*$) & Classical & Subcase & 3.2\,h & 6 (G,A,O) & No & Full & 58 & \texttt{24961207} \\
+23 & Polyhedral \& Comb.\ Opt. & Conforti--Cornu\'ejols (rank $\le 3, \tau\le 2$, star-MFMC, 2-sum) & Classical & Subcase & 5.9\,h & 6 (G,A,O) & No & Full & 92 & \texttt{24968574} \\
+24 & Polyhedral \& Comb.\ Opt. & Hirsch bound $\Delta(4,14)\le 10$ (4-polytopes \& 3-spheres) & Classical & Subcase & 3.6\,h & 6 (G,A,O) & No & Axiom & 171$^{\dagger}$ & \texttt{24970388} \\
+25 & Math.\ Physics \& Biology & Dual-site phosphorylation unbounded multistability & Classical & Subcase & 7.1\,h & 8 (G,A,O) & No & Core & 74 & \texttt{24972589} \\
+26 & Extremal Combinatorics & Earth--Moon biplanar graphs ($i_3(G)\le 1 \Rightarrow \chi(G)\le 9$) & FrontierMath & Subcase & 3.8\,h & 10 (G,A,O) & No & Full & 103 & \texttt{24973798} \\
+27 & Discrete \& Convex Geometry & Szemer\'edi--Trotter incidence lower-bound constant (\#6.56, v2) & AlphaEvolve & Subcase & 4.8\,h & 7 (G,A,O) & Yes* & Core & 80 & \texttt{24985483} \\
+28 & Analysis \& Poly.\ Ineq. & Rudin polynomials on $\mathbb{S}^d$ (low-degree bounds, v2) & AlphaEvolve & Subcase & 5.9\,h & 8 (G,A,O) & Yes* & Core & 129 & \texttt{24985988} \\
+\bottomrule
+\end{tabular}}
+\end{table}

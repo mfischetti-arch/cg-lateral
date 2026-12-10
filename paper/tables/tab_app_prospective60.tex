@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\caption{Pre-specified prospective replication on \texttt{ConfirmProspective60} across \texttt{Qwen3.5-9B} (Panel~A, 300 runs) and \texttt{Qwen3-32B-FP8} (Panel~B, 300 runs; 600 runs total, strict 320{,}000-token hard cap, zero overshoots): 30 problems from \nolinkurl{MathArena/brumo_2025} and 30 from \nolinkurl{MathArena/hmmt_nov_2025}. Exact McNemar contrasts versus \texttt{CG-Direct} (primary: \texttt{Adaptive-Cons.}; 3-test Holm secondary family: \texttt{AMS-Hard}, \texttt{Wave44-Simple}, \texttt{CG-Lateral}).}
+\label{tab:app_prospective60}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method & Pooled ($N=60$) & BRUMO (30) & HMMT Nov (30) & Tot.\ Tok. & Solver Wall & LLM API & vs.\ \texttt{CG-Direct} ($p$ / $p_{\mathrm{Holm}}$) \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{Panel A: \texttt{Qwen3.5-9B} (300 runs, 320k hard cap, 0 overshoots)}} \\
+\midrule
+\texttt{CG-Direct} & 47/60 (78.3\%) & 25/30 (83.3\%) & 22/30 (73.3\%) & 188.5k & 599\,s & 1582\,s & -- \\
+\texttt{CG-Lateral} & 46/60 (76.7\%) & 25/30 (83.3\%) & 21/30 (70.0\%) & 182.6k & 576\,s & 1511\,s & 1.0000 / 1.0000 \\
+\texttt{Adaptive-Cons.} & 46/60 (76.7\%) & 26/30 (86.7\%) & 20/30 (66.7\%) & 150.9k & 1075\,s & 1525\,s & 1.0000 (prim.) \\
+\texttt{Wave44-Simple} & 44/60 (73.3\%) & 23/30 (76.7\%) & 21/30 (70.0\%) & 146.3k & 412\,s & 1498\,s & 0.5488 / 1.0000 \\
+\texttt{AMS-Hard} & 40/60 (66.7\%) & 24/30 (80.0\%) & 16/30 (53.3\%) & 138.1k & 905\,s & 1106\,s & 0.0391 / 0.1172 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{Panel B: \texttt{Qwen3-32B-FP8} (300 runs, 320k hard cap, 0 overshoots)}} \\
+\midrule
+\texttt{CG-Direct} & 46/60 (76.7\%) & 25/30 (83.3\%) & 21/30 (70.0\%) & 128.1k & 1367\,s & 3259\,s & -- \\
+\texttt{CG-Lateral} & 47/60 (78.3\%) & 26/30 (86.7\%) & 21/30 (70.0\%) & 117.7k & 1245\,s & 3011\,s & 1.0000 / 1.0000 \\
+\texttt{Adaptive-Cons.} & 43/60 (71.7\%) & 24/30 (80.0\%) & 19/30 (63.3\%) & 128.5k & 2368\,s & 3267\,s & 0.3750 (prim.) \\
+\texttt{Wave44-Simple} & 44/60 (73.3\%) & 26/30 (86.7\%) & 18/30 (60.0\%) & 127.8k & 1152\,s & 3324\,s & 0.7266 / 1.0000 \\
+\texttt{AMS-Hard} & 46/60 (76.7\%) & 27/30 (90.0\%) & 19/30 (63.3\%) & 99.7k & 2003\,s & 2397\,s & 1.0000 / 1.0000 \\
+\bottomrule
+\end{tabular}}
+\end{table}

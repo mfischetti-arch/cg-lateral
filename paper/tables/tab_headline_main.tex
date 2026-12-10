@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Headline solve accuracy across all four testbeds and the pooled evaluation ($N=280$). Bold entries mark the best accuracy in each row. Complete confidence intervals, token counts, latencies, and exact McNemar $p$-values are reported in Appendix~\ref{app:tables}.}
+\label{tab:headline}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Testbed (Model) & $N$ & \texttt{Pass@1} & \texttt{Maj@8} & \texttt{AMS-Adapter} & \texttt{CG-Direct} & \texttt{CG-Lateral} \\
+\midrule
+MathArena (\texttt{Qwen3.5-9B}) & 80 & 16.2\% (13/80) & 27.5\% (22/80) & 25.0\% (20/80) & 35.0\% (28/80) & \textbf{37.5\% (30/80)} \\
+Confirm60 (\texttt{Qwen3.5-9B}) & 60 & 55.0\% (33/60) & 71.7\% (43/60) & 68.3\% (41/60) & 80.0\% (48/60) & \textbf{83.3\% (50/60)} \\
+LiveCodeBench v6 (\texttt{Qwen3.5-9B}) & 60 & 28.3\% (17/60) & 38.3\% (23/60) & 48.3\% (29/60) & \textbf{50.0\% (30/60)} & 43.3\% (26/60) \\
+MathArena (\texttt{Qwen3-32B-FP8}) & 80 & 22.5\% (18/80) & 22.5\% (18/80) & 26.2\% (21/80) & \textbf{31.2\% (25/80)} & 26.2\% (21/80) \\
+\midrule
+Pooled Math (3 suites) & 220 & 29.1\% (64/220) & 37.7\% (83/220) & 37.3\% (82/220) & \textbf{45.9\% (101/220)} & \textbf{45.9\% (101/220)} \\
+\textbf{Pooled All Suites} & 280 & 28.9\% (81/280) & 37.9\% (106/280) & 39.6\% (111/280) & \textbf{46.8\% (131/280)} & 45.4\% (127/280) \\
+\bottomrule
+\end{tabular}}
+\end{table}

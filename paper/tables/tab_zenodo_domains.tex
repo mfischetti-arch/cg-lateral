@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Domain breakdown of the 28 curated open-problem instances archived on Zenodo under the open-research \texttt{CG-Lateral} protocol (13 fully closed instances, 15 proved subcases/regimes of broader open conjectures; median active wall-clock 3.8\,h excluding unattended idle gaps $>1.5$\,h; \texttt{PO} contributed on 10/28 instances). Full per-instance telemetry and DOIs appear in Table~\ref{tab:app_zenodo28}.}
+\label{tab:zenodo_domains}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccp{9.6cm}@{}}
+\toprule
+Mathematical Domain & Instances & Closed / Subcase & \texttt{PO}* & Representative Certified Results \\
+\midrule
+Covering \& Hadwiger Geom. & 10 & 10 / 0 & 4 & Disk covering (square $n=8,9,10$; triangle $7,8$; pentagon $6,7$; hexagon $8,9$) and exact Hadwiger simplices $\Gamma_{n+3}(S^n)$, $\Gamma_7(S^3)=7/11$ \\
+Polyhedral \& Comb.\ Opt. & 5 & 0 / 5 & 0 & Hirsch bounds $\Delta(4,13)\le 9$ and $\Delta(4,14)\le 10$, Seymour dyadic ($\le 5, \le 7$), Conforti--Cornu\'ejols (rank $\le 3$) \\
+Extremal Combinatorics & 5 & 0 / 5 & 1 & Frankl height-5 and 3-set $h(D_T)\le 3$, Tuza $\Delta(T(G))\le 5$, Tutte 3-flow (shores $\le 11$), Earth--Moon ($i_3(G)\le 1$) \\
+Discrete \& Convex Geometry & 3 & 2 / 1 & 3 & Packing unit regular hexagons ($n=6,7$) and Szemer\'edi--Trotter point--line incidence lower bounds (AlphaEvolve repository) \\
+Math.\ Physics \& Biology & 3 & 0 / 3 & 0 & Static vacuum Einstein $\Lambda>0$ (cubic reduction), conformally hyperbolic AdS Penrose ($\Lambda=-3$), dual-site phosphorylation \\
+Analysis \& Poly.\ Ineq. & 2 & 1 / 1 & 2 & Primal Smale mean value conjecture at $d=6$ (exact $\mathbb{Q}$-SOS) and Rudin polynomials on $\mathbb{S}^d$ (AlphaEvolve repository) \\
+\midrule
+\textbf{Total Curated Portfolio} & \textbf{28} & \textbf{13 / 15} & \textbf{10} & All 28 archived with Lean~4 kernel checks (7 Full pure + 1 Full Mathlib, 18 Core, 2 Axiom) \\
+\bottomrule
+\end{tabular}}
+\end{table}
