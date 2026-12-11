@@ -3,7 +3,7 @@
 Official code, standalone agent skill (`CG-Lateral-SKILL.md`, v2.6), verified open-weight benchmark archives, deterministic paper-asset pipeline, and curated 28-instance Zenodo catalog for:
 
 > **Matteo Fischetti**, *Consensus-Gated Lateral Prompting for Mathematical Discovery* (December 2026).  
-> Preprint PDF: [`Lateral-Prompting-Paper-2026-12-10.pdf`](Lateral-Prompting-Paper-2026-12-10.pdf)
+> **arXiv:** [`arXiv:2612.17067`](https://arxiv.org/abs/2612.17067) (`cs.AI`, cross-listed `cs.LG`, `math.OC`) · **Zenodo Archive:** [`10.5281/zenodo.25061496`](https://doi.org/10.5281/zenodo.25061496) · **Preprint PDF:** [`Lateral-Prompting-Paper-2026-12-10.pdf`](Lateral-Prompting-Paper-2026-12-10.pdf)
 
 ## Repository Layout
 
@@ -87,7 +87,22 @@ All 28 records carry Lean 4 kernel checks (27 zero-dependency Pure Lean 4.36.0 +
 | 9 | Primal Smale mean value conjecture at d=5 (Q-SOS) | AlphaEvolve | [10.5281/zenodo.24987885](https://doi.org/10.5281/zenodo.24987885) | Independent re-proof of settled d=5 case |
 | 10 | Optimal covering of the unit square by 6 equal disks | Covering lit. | [10.5281/zenodo.24989362](https://doi.org/10.5281/zenodo.24989362) | Independent re-proof of settled case (2019) |
 
+## Citation
+
+```bibtex
+@misc{fischetti2026cglateral,
+  author        = {Matteo Fischetti},
+  title         = {Consensus-Gated Lateral Prompting for Mathematical Discovery},
+  year          = {2026},
+  eprint        = {2612.17067},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.17067},
+  doi           = {10.5281/zenodo.25061496}
+}
+```
+
 ## Licensing
 
 - **Code, scripts, and `CG-Lateral-SKILL.md`:** MIT License (see [`LICENSE`](LICENSE)).
-- **Manuscript (`paper/manuscript.tex`, `Lateral-Prompting-Paper-2026-12-10.pdf`):** Author-retained copyright under the standard arXiv non-exclusive license to distribute (non-CC). If published in *Transactions on Machine Learning Research* (TMLR), the published journal version is distributed under CC BY 4.0 per TMLR editorial policy.
+- **Manuscript (`paper/manuscript.tex`, `Lateral-Prompting-Paper-2026-12-10.pdf`):** Author-retained copyright under the standard arXiv non-exclusive license to distribute (non-CC).
