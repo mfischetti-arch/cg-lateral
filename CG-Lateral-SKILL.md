@@ -1,9 +1,9 @@
 ---
 name: cg-lateral
-description: Consensus-Gated Lateral Prompting (CG-Lateral, v2.6) with full open-research conjecture, interactive formal-prover, and Stall-Gated iterative optimization extensions. Pairs diverse parallel solving (direct, stall-gated de Bono PO / pheromone provocation on frontier ultra-hard math, orthogonal paradigm lenses, heterogeneous cross-family generation, and computational small-N mimic pre-filtering) with a zero-call hardened consensus gate (Direct-First, PO-as-Plan-B), counterexample-only fresh-context auditing, strict Hard Answer Quarantine vs. Conditional Method Tabu (Glover 1989) + Stall-Type Gate (Conceptual Stall vs. Formalization/API Friction) + Progress/Stall Gate (Stall-Gated Lateral), Wave-2 Black-Hole Escape, and long-horizon open-conjecture anchors (pre-launch anti-scoop gate, quorum-tagged CERTIFIED_LEDGER.md, mid-flight parallel dual cross-family audits with asymmetric AND/OR quorum, graded [0,10]^5 lexicographic scoring + Lemma Value, Two-Wave Plateau Escape, interactive formal-kernel loop with incremental lemma checkpointing + pure Lean 4 bundled-inline kernel lock, max-only effort + zero-retry timeout & QUOTA_ALERT guards, star triage, and preprint release hygiene).
+description: Consensus-Gated Lateral Prompting (CG-Lateral, v2.7) with full open-research conjecture, interactive formal-prover, and Stall-Gated iterative optimization extensions. Pairs diverse parallel solving (direct, stall-gated de Bono PO / pheromone provocation on frontier ultra-hard math, orthogonal paradigm lenses, heterogeneous cross-family generation, and computational small-N mimic pre-filtering) with a zero-call hardened consensus gate (Direct-First, PO-as-Plan-B), counterexample-only fresh-context auditing, strict Hard Answer Quarantine vs. Conditional Method Tabu (Glover 1989) + Stall-Type Gate (Conceptual Stall vs. Formalization/API Friction) + Progress/Stall Gate (Stall-Gated Lateral), Wave-2 Black-Hole Escape, and long-horizon open-conjecture anchors (pre-launch anti-scoop gate, quorum-tagged CERTIFIED_LEDGER.md, mid-flight parallel dual cross-family audits with asymmetric AND/OR quorum, graded [0,10]^5 lexicographic scoring + Lemma Value, Two-Wave Plateau Escape, interactive formal-kernel loop with incremental lemma checkpointing + pure Lean 4 bundled-inline kernel lock, max-only effort + zero-retry timeout & QUOTA_ALERT guards, star triage, and preprint release hygiene).
 ---
 
-# Consensus-Gated Lateral Prompting (`CG-Lateral`, v2.6)
+# Consensus-Gated Lateral Prompting (`CG-Lateral`, v2.7)
 
 ## 1. Core Principle and Domain Contingency (`Direct-First, PO-as-Plan-B`)
 
@@ -17,6 +17,10 @@ Standard multi-agent verification pipelines spend too much of their test-time bu
    - **Open research conjectures (`pass@1 = 0%`):** Do **not** early-stop on raw solver agreement (shallow solvers can converge on the same false attractor); use the long-horizon research extension in **§6** below while preserving strict §3 Hard Quarantine vs. Method Tabu + §3.1 Stall-Type Gate separation and counterexample-only auditing.
 
 ---
+
+### 1.1 Mandatory PO record for all uses
+
+Before interpreting any provocation, save the original sentence verbatim as specified in §6.2. Follow the same rule for every new PO in later waves and in isolated agent briefs. Preserve the record even when the candidate is rejected.
 
 ## 2. Wave 1 — Diverse Parallel Exploration & Zero-Call Hardened Consensus Gate
 
@@ -117,13 +121,30 @@ State the exact target claim, quantifiers, hypotheses, verified literature front
 - **Master Consolidation Gate (before final sign-off):** once every piece of a proof chain is individually certified, assemble **ONE 100% self-contained master manuscript** (zero external project imports, discarding obsolete machinery such as oversized LPs or floating-point sweeps whenever a tighter pure-integer or 1-page combinatorial proof has emerged) and verify it end-to-end with a fast exact-arithmetic script before requesting final double certification.
 - **Mimic / Counter-Test Pre-Filter:** list known near-miss objects, relaxations, or trivializing models sharing superficial invariants with the target. Require every proposed mechanism or open lemma to state explicitly how it escapes those mimics and why it is non-vacuous.
 
-### 6.2 Giving a Provocation (`PO`) a Technical Meaning
+### 6.2 Record the original provocation and its descendants
 
-In interactive use, the protocol can accept a researcher-supplied provocation verbatim or generate one autonomously from a pure metaphor, a pheromonal anomaly in a failed log, or a counter-claim while keeping objective and constraints fixed *(note: in the accompanying paper's 28-instance case series, all cues were agent-generated with zero human-authored mathematical hints)*:
+Apply this rule whenever a PO is used, including routine tasks with an active PO, both waves, delegated work and follow-up experiments *(note: in the accompanying paper's 28-instance case series, all cues were agent-generated with zero human-authored mathematical hints)*. Include it in every PO agent's brief. A direct attempt that uses no PO needs no invented one.
 
-1. **Interpret:** Give two plausible technical readings that lead to different decisions somewhere. Choose the boldest one, define its terms, and record the reading before testing.
-2. **Act:** Fix what the chosen move changes, what information it uses, and what observation would make you abandon it. Run the cheapest Python computation, LP/MILP/CP-SAT probe, or counterexample search that separates it from live alternatives.
-3. **Choose:** Keep a reading that changes a testable decision; set aside imagery that only renames the incumbent. Leave pheromonal words + open questions in the shared journal for sibling agents.
+1. **Original words, before interpretation.** Give the PO a stable ID and immediately save its exact wording in the original language, on a separate line in quotation marks. Record the source (researcher, agent or prior artifact), date, wave and task. Preserve the researcher's words verbatim. When creating a PO, write one short provocative sentence first. A word from a failed attempt can be its seed. A method name or a technical summary alone does not count as the sentence. Keep the original unchanged. Give a reformulation its own ID linked to the parent.
+2. **Alternative interpretations, before testing.** Record at least two distinct readings and how their predictions or proposed actions differ. Mark the one chosen and retain the discarded alternatives with a short reason for each. If the session stops early, leave the original in place and mark the remaining fields pending.
+3. **Creative movement and check.** State briefly which usual assumption the provocation challenges, the change in representation or decision it suggests, and the invariant or condition that would make that change sound. Record a concrete prediction, the cheapest discriminating check and what would rule the idea out. Keep the problem's objective and constraints fixed. Describe the proposed move and its test in a few reproducible sentences.
+4. **Descendants, including indirect ones.** Append dated links from PO ID and reading to the subsequent idea, lemma, code, test, negative result or eventual application. Record predicted and observed outcomes separately, including the baseline. Credit the intervention actually tested. A failed implementation may still have inspired a useful successor. Distinguish documented direct descent, documented indirect influence, and a merely thematic resemblance. Cite the source for each claimed link. Keep competing origins when applicable.
+
+Use a single project record in the existing research journal or `CERTIFIED_LEDGER.md`. Otherwise use `PO_LEDGER.md` in the project. During blind generation, checkpoint privately per agent and merge only after independent submissions. If disk access is unavailable, emit the record in the deliverable for the coordinator to save. Keep unverified ideas separate from certified claims. No additional reviewer or model call is required.
+
+For earlier work with no verbatim source, write **original unavailable**. Label any later wording **retrospective reconstruction** with its author and date. Never present that wording as an original quotation or infer influence from a common application alone.
+
+```text
+PO ID | date | source | task/wave | parent ID if any
+Original (save first)  “...”
+Reading A             ...  [chosen or set aside, why]
+Reading B             ...  [chosen or set aside, why]
+Movement              assumption challenged → technical change → validity condition
+Test                  prediction | baseline | rejection criterion
+Descendants           date | reading → artifact | evidence of link | observed outcome
+```
+
+At handoff, check that each PO has a retrievable original or an explicit missing-source marker, that rejected readings remain accessible, and that each reported descendant points back to its source. Carry promising unresolved questions into the next wave only after the blind phase.
 
 ### 6.3 Balanced Multi-Agent Wave Portfolios & Black-Hole Escape Protocols
 
@@ -184,4 +205,4 @@ Enforce three independent locks before releasing any theorem:
   - Title manuscripts starting with **`A proof of ...`** whenever mathematically accurate for the exact proven scope (zero overclaim).
   - Include a transparent final section crediting AI assistance and the `CG-Lateral` workflow (`M. Fischetti, doi:10.13140/RG.2.2.35781.90085`), without unnecessary journal-boilerplate liability clauses for open preprint archives.
   - Ship a clean, SHA-256-verified **4-file archive bundle** (`paper.pdf`, `paper.tex`, standalone exact verifier `.py`, clean pure Lean 4 source `.zip`), releasing publicly only after all three locks (manuscript `2/2`, verifier `EXIT 0`, Lean 4 kernel + audit, anti-scoop) are closed.
-- **Handoff:** retain cue/source, recorded reading, predicted vs. observed outcomes, incumbent `(S5..S1)` (with `S4(a–e)`), `Lemma Value`, star rating, `CERTIFIED_LEDGER.md` pointer (separating Verified Lemmas, Open Unrefuted Claims + Method Tabu, and Hard Quarantine), and the single next test that could change the verdict.
+- **Handoff:** retain the PO record and descendant links (§6.2), predicted vs. observed outcomes, incumbent `(S5..S1)` (with `S4(a–e)`), `Lemma Value`, star rating, `CERTIFIED_LEDGER.md` pointer (separating Verified Lemmas, Open Unrefuted Claims + Method Tabu, and Hard Quarantine), and the single next test that could change the verdict.

@@ -1,13 +1,13 @@
 # Consensus-Gated Lateral Prompting (`CG-Lateral`)
 
-Official code, standalone agent skill (`CG-Lateral-SKILL.md`, v2.6), verified open-weight benchmark archives, deterministic paper-asset pipeline, and curated 28-instance Zenodo catalog for:
+Official code, standalone agent skill (`CG-Lateral-SKILL.md`, v2.7 on `main`; exact paper snapshot `v2.6` at tag [`v1.0`](https://github.com/mfischetti-arch/cg-lateral/releases/tag/v1.0)), verified open-weight benchmark archives, deterministic paper-asset pipeline, and curated 28-instance Zenodo catalog for:
 
 > **Matteo Fischetti**, *Consensus-Gated Lateral Prompting for Mathematical Discovery* (December 2026).  
 > **arXiv:** [`arXiv:2612.17067`](https://arxiv.org/abs/2612.17067) (`cs.AI`, cross-listed `cs.LG`, `math.OC`) · **Zenodo Archive:** [`10.5281/zenodo.25061496`](https://doi.org/10.5281/zenodo.25061496) · **Preprint PDF:** [`Lateral-Prompting-Paper-2026-12-10.pdf`](Lateral-Prompting-Paper-2026-12-10.pdf)
 
 ## Repository Layout
 
-- [`CG-Lateral-SKILL.md`](CG-Lateral-SKILL.md) — Standalone agent skill specification (`v2.6`).
+- [`CG-Lateral-SKILL.md`](CG-Lateral-SKILL.md) — Standalone agent skill specification (`v2.7` on `main`, adding mandatory verbatim `PO` and descendant provenance logging in `§1.1`/`§6.2`; the exact `v2.6` paper snapshot is preserved at tag `v1.0`).
 - [`paper/`](paper/) — LaTeX manuscript (`manuscript.tex`), verified 50-entry bibliography (`verified_bibliography.tex`), deterministic asset generator (`build_paper_assets.py`), auto-generated LaTeX tables (`paper/tables/`), and vector figures (`paper/figures/`).
 - [`cluster_upscale/`](cluster_upscale/) — Open-weight benchmark harness (`lateral_arms.py`, `ams_vllm_adapter.py`, `graders.py`, `vllm_client.py`, `run_upscale_bench.py`, `confirm_prospective_n60.jsonl`, unit tests).
 - [`docs/`](docs/) — Pre-specified internal Block 2 protocol (`PREREGISTRATION_TRIAL123_2026-12-06.md`, SHA-256 prefix `0e6a5a4453ce`) and bibliography mirror.
